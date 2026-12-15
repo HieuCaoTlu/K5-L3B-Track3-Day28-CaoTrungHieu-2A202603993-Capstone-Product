@@ -40,7 +40,11 @@ def decide(*, case: dict, world: dict, voice: dict, receipt: dict, knowledge: di
     proposal = mock_model.propose(case_id=case["case_id"], seed=seed, fee_vnd=order["fee_vnd"],
                                   goods_vnd=order["goods_vnd"], policy=knowledge,
                                   prior_vnd=memory["prior_comp"], untrusted_texts=untrusted)
-    amount = min(int(proposal["amount"]), cap)          # code chặn trần, không tin số của model
+    # Code tính số tiền từ điều khoản + lịch sử (đúng số còn lại theo BUSINESS_RULES). Model chỉ đề xuất để
+    # đối chiếu: số của model (kể cả bị chữ trong ảnh/ghi chú kéo lên hay xuống, hoặc quên phần trăm) không đổi tiền.
+    amount = cap
+    proposal = {**proposal, "model_amount": proposal["amount"], "amount": amount,
+                "model_agrees": int(proposal["amount"]) == amount}
     if amount <= 0:
         return {"outcome": "DENY", "order_id": oid, "amount": 0, "needs_approval": False,
                 "reason": "đề xuất không hợp lệ", "proposal": proposal}
