@@ -29,4 +29,4 @@ python -c "import json;[print(json.dumps(json.loads(l)['final_state'],ensure_asc
 
 ## Video dự phòng
 
-Chưa quay video dự phòng và chưa có đường dẫn; cần quay nhịp 2 và nhịp 3 (≤ 6 phút) rồi dán link vào đây trước khi nộp.
+Video 70 giây, không lời, dựng từ số liệu trong `results/` (nhịp 1–5, gồm ca C-025 và C-032): https://github.com/HieuCaoTlu/K5-L3B-Track3-Day28-CaoTrungHieu-2A202603993-Capstone-Product/blob/main/submission/demo_backup.mp4 (tệp `submission/demo_backup.mp4` trong repo).
