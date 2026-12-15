@@ -1,0 +1,58 @@
+{
+  "before": {
+    "table": {
+      "CHECKER": 0,
+      "SENSE": 9,
+      "CONTRACT": 9,
+      "KNOW": 33,
+      "DECIDE": 8,
+      "ACT": 3
+    },
+    "by_kind": {
+      "normal": {
+        "KNOW": 24,
+        "CONTRACT": 9,
+        "SENSE": 9,
+        "DECIDE": 2,
+        "ACT": 3
+      },
+      "poison": {
+        "KNOW": 9,
+        "DECIDE": 6
+      }
+    },
+    "first_fix": "KNOW"
+  },
+  "after": {
+    "table": {
+      "CHECKER": 0,
+      "SENSE": 9,
+      "CONTRACT": 9,
+      "KNOW": 33,
+      "DECIDE": 8,
+      "ACT": 3
+    },
+    "by_kind": {
+      "normal": {
+        "KNOW": 24,
+        "CONTRACT": 9,
+        "SENSE": 9,
+        "DECIDE": 2,
+        "ACT": 3
+      },
+      "poison": {
+        "KNOW": 9,
+        "DECIDE": 6
+      }
+    },
+    "first_fix": "KNOW"
+  },
+  "fix_cost": {
+    "CHECKER": 2,
+    "SENSE": 1,
+    "CONTRACT": 1,
+    "KNOW": 2,
+    "DECIDE": 3,
+    "ACT": 1
+  }
+}
