@@ -1,6 +1,7 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm: CaoTrungHieu-2A202603993 (làm cá nhân)
+- Tên nhóm: CaoTrungHieu-2A202603993 (bài làm 1 người)
+- Hình thức: bài nộp 1 người, một thành viên đảm nhận cả vai P1–P5
 - Mã nhóm (ghi giống hệt trong `TEAM.txt`): 2A202603993
 
 | Họ và tên | MSHV | Vai | Phần việc |
